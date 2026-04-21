@@ -28,6 +28,9 @@ A two-decade career arc — from engineering rigor to enterprise agility to AI-f
 | 🎶 **MyOctaves** | Weekly music discovery — 70+ Indian music legends, musical almanac & recommendations | [Live](https://myoctaves.vercel.app) |
 | 📖 **E-GAME** | English Grammar Access Made Easy — interactive lessons, quizzes & word games | [Live](https://e-game-web.vercel.app) |
 | 🎮 **Gamio** | Multiplayer party game — 10 games, real-time rooms, live leaderboards | [Live](https://playgamio.onrender.com) |
+| ✎ **ArtiKraft** | Interactive newsletter builder — 11 templates, 19+ block types, drag-and-drop editing & export | [Live](https://artikraft.vercel.app) |
+| 🎵 **MusiciAIn** | AI music composer — multi-layered composition, 72 Indian ragas, pro sequencer & virtual keyboard | [Live](https://musicain.vercel.app) |
+| 📰 **vAIbe** | Weekly AI newsletter — curated insights, trends & practical takeaways delivered every Friday | [Live](https://sivakanthb.github.io/vaibe-newsletter/) |
 
 > *New apps every week — built alongside AI coding agents to stay honest about where AI accelerates and where human judgment remains essential.*
 
